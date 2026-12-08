@@ -255,6 +255,3 @@ Pull requests são bem-vindos, principalmente para ampliar a base de assinaturas
 
 Distribuído sob a licença MIT. Use, adapte e redistribua livremente, mantendo os avisos de autorização e uso responsável descritos acima.
 
----
-
-Desenvolvido para o canal **Cybersegurança na Prática** (CyberGuard Academy).
